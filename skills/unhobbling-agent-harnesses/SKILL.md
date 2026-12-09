@@ -3,7 +3,7 @@ name: unhobbling-agent-harnesses
 description: Audit AI agent prompts and harness architecture for obsolete instructions, unnecessary verification, forced delegation, artificial blockers, wasted tokens, brittle routing and recovery. Use for prompt audit, harness audit, model migrations, or agent cost and reliability reviews across any LLM provider.
 license: Apache-2.0
 metadata:
-  author: zabillia
+  author: Bl0ck154
   version: "0.1.0"
 ---
 
