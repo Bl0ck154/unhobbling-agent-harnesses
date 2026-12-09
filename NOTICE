@@ -13,3 +13,7 @@ Modifications (December 9, 2026): rewritten as a compact, provider-neutral
 Agent Skill with shared evidence and verification workflow; model-specific
 API assumptions replaced with checks against the actual target routes;
 adapted to mixed-model systems and production recovery.
+
+Further modifications in v0.2.0 (December 9, 2026): expanded provider-neutral
+port of the original audit groups, classifications, keep lists and verification
+steps. See docs/upstream-coverage.md in the repository for the differences.

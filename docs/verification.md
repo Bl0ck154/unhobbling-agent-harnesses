@@ -21,3 +21,9 @@ These are single-task harness-audit smoke tests, not comparative evaluations of 
 ## Prompt-audit smoke test
 
 A second fixture included a JSON application contract and contradictory plain-text prompt. Claude Code Sonnet identified the conflict, proposed retaining the JSON contract, and correctly marked target-model behavior unverified. No fixture changes. Antigravity's separate prompt-audit attempt produced no audit because headless command permission was denied; no permissions were relaxed. Prompt-audit behavior in Codex and Antigravity remains unverified.
+
+## v0.2.0 — fidelity review (December 9, 2026)
+
+Compared the pinned upstream prompt and harness audit files with the expanded port. Separate read-only document reviews by Claude Sonnet (prompt) and Codex gpt-6.1-sol (harness) found gaps in the initial draft. The final edits address concrete-fix thresholds, conflict/stale-fact exceptions, deterministic execution, specialist consolidation, budget semantics, unavailable provenance, compaction eligibility, and corroboration of transcript evidence. The reviews do not establish exhaustive equivalence, and the final revised wording has not been independently re-reviewed.
+
+Local checks passed for all eight groups, seven prompt subgroups, four harness classes, nineteen keep-list principles, relative Markdown links, identical bundled license and attribution, and the executable synthetic fixture. These checks verify structure and packaging, not live model behavior. The v0.1.0 smoke results above do not establish v0.2.0 behavior. No new model calls were used after the two document reviews.
