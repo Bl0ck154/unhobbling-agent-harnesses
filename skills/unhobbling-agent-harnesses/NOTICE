@@ -1,0 +1,15 @@
+Unhobbling Agent Harnesses — independent provider-neutral adaptation.
+
+Based on the prompt-audit and harness-audit methodology in the Anthropic
+claude-api skill, Copyright 2026 Anthropic, PBC, licensed Apache-2.0.
+
+Upstream snapshot: c82f95bc9d46711013adb11f692bcd915f559ce0
+https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api
+
+Source guide: Lance Martin, Unhobbling agent harnesses, December 8, 2026
+https://claude.dev/blog/unhobbling-agent-harnesses/
+
+Modifications (December 9, 2026): rewritten as a compact, provider-neutral
+Agent Skill with shared evidence and verification workflow; model-specific
+API assumptions replaced with checks against the actual target routes;
+adapted to mixed-model systems and production recovery.

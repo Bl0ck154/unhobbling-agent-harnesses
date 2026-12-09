@@ -9,7 +9,7 @@ metadata:
 
 # Unhobbling agent harnesses
 
-Independent adaptation of Anthropic's prompt-audit and harness-audit methodology, rewritten for any model. See the repository NOTICE.
+Independent adaptation of Anthropic's prompt-audit and harness-audit methodology, rewritten for any model. See the bundled NOTICE and LICENSE.
 
 Find the smallest change that improves task completion, cost or latency without weakening required guarantees. Shorter prompts and fewer calls are means, not success criteria.
 
