@@ -17,6 +17,8 @@ Inspect the assembled prompts and their sources: system/developer messages, rule
 | Stale configuration | Confirm supported parameters, context sizes, reasoning controls, output limits, tool formats and capabilities using current target documentation. Tune using actual measurements. |
 | Unnecessary context or reminders | Trace repeated data, schema overhead and reminders. Reduce duplication without losing task evidence, instructions needed after compaction, or context required by a weaker route. |
 
+Additional candidates: generic verification rituals, mandatory delegation, unnecessary tool-use suppression, false resource countdowns, stale progress/format restrictions, and role or evaluation language that substitutes for actual requirements. Check missing or contradictory context against code. Do not shorten instructions merely because they are long; a deliberate recap, precise domain facts, and a required format example may be useful. When the deployed model needs different guidance, adding a concise instruction can be the correct fix.
+
 A word such as MUST is not a defect by itself. A necessary restriction, domain fact, calibrated example, required output shape, visual observation or verified compatibility workaround can be load-bearing. Never infer that the removal of one instruction is safe simply because it worked on a different model.
 
 For each proposed edit, show what changes in the assembled request and what observable result will establish that the revised prompt still works.
