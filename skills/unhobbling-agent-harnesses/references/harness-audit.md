@@ -17,6 +17,10 @@ Map the execution loop from admission to completion and recovery. Inspect actual
 | Missing observability and misleading results | Return actionable failures rather than success-shaped errors. Record enough evidence to distinguish timeout, rate limit, denial, invalid output and completion. Use existing reporting or handoff channels. |
 | Long-running work and restarts | Verify that completion signals actually reach the consumer, that polling is useful, and that restarts resume safely without duplicated payments, publication or lost results. |
 
+Also inspect forced plan/read-before-edit gates, context resets and rigid sprint cycles, duplicated extraction after a decision, unnecessary preloading, and repeated diagnostic text. Preserve tool preconditions that actually enforce permissions or prevent data loss. Verify that empty final responses do not silently count as completion. Make error and denial messages describe the actual constraint and permitted recovery. Where the agent cannot complete a task, use the existing escalation path; expose real elapsed time or budget when useful, without inventing countdowns.
+
+For model-specific settings (reasoning depth, sampling, output limit and compaction), verify accepted values and measure changes on the target. Retain the mechanism where needed. Keep actual completion checks and controls with demonstrated current benefit.
+
 Prefer reducing repeated model calls, redundant orchestration and overlapping responsibilities to adding another layer. Do not replace required authorization, security, financial or data-integrity checks with model judgment. Do not remove actual visual evidence from image-dependent decisions. Do not invent retry counts, new approval gates or feature flags; justify any necessary new mechanism using the concrete failure.
 
 If the audit identifies a real security or correctness gap, repair it through an existing structural boundary where possible. If a limit is necessary, distinguish the hard backstop from ordinary task completion and measure its effect on each affected route.

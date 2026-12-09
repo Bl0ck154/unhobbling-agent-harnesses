@@ -1,6 +1,15 @@
 # Unhobbling Agent Harnesses — for any LLM
 
-Provider-neutral prompt audit and harness audit for AI agents. Inspired by Anthropic's December 8, 2026 guide [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/), adapted for projects that use Claude, GPT, Gemini, DeepSeek, Qwen, GLM, open-weight models, or mixed-model routing.
+A provider-neutral adaptation of Anthropic's **prompt-audit** and **harness-audit** skills from Claude Code. Audit AI agent prompts and orchestration for Claude, GPT, Gemini, DeepSeek, Qwen, GLM and other models.
+
+Based on [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) by **Lance Martin (Anthropic), published December 8, 2026**.
+
+Original sources from the Apache-2.0 Claude Code claude-api skill:
+
+- [prompt-audit.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/shared/prompt-audit.md)
+- [harness-audit.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/shared/harness-audit.md)
+
+This is an independent adaptation, not an official Anthropic project. See [NOTICE](NOTICE) for attribution and [upstream coverage](docs/upstream-coverage.md) for what was adapted.
 
 Remove outdated instructions and unnecessary agent orchestration where evidence supports it. Keep the structure that protects correctness, security and reliable execution.
 
@@ -12,6 +21,12 @@ With the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```sh
 npx skills add zabillia/unhobbling-agent-harnesses
+```
+
+To install in the current project for selected clients:
+
+```sh
+npx skills add zabillia/unhobbling-agent-harnesses -a claude-code codex antigravity-cli
 ```
 
 Or copy `skills/unhobbling-agent-harnesses/` into your client's supported skills directory. Clients without native skill discovery can read SKILL.md and its linked audit files directly.
@@ -41,6 +56,10 @@ The auditing model and the model running the application can differ. Recommendat
 
 Each finding names the affected file, target model or route, evidence, proposed action, risk and verification. An audit can return no findings. Changes are hypotheses until tested on representative tasks.
 
+## Example
+
+The [worked example](examples/README.md) shows a redundant reviewer whose result is ignored. Its executable fixture reduces six model-call stubs to three while preserving output and final state. This is a deterministic demonstration, not a live LLM benchmark.
+
 ## Why this exists
 
 Anthropic's experiments illustrate how structure tuned to an earlier model can become counterproductive. The results are specific to their tested models and benchmark. This project carries over the audit methodology, not a promise of equivalent savings for other models.
@@ -49,7 +68,7 @@ It distinguishes redundant model-quality checks from hard guarantees such as aut
 
 ## Status and provenance
 
-Initial release: December 9, 2026. Portable Markdown instructions; cross-client installation and cross-model audit quality have not yet been benchmarked. Client support and model capabilities vary.
+Initial release: December 9, 2026. Portable Markdown instructions; see [verification](docs/verification.md) for what has actually been tested. Client support and model capabilities vary.
 
 An independent adaptation, not an official Anthropic project. See [NOTICE](NOTICE) for upstream sources and license. Contributions with reproducible before/after evaluations are welcome.
 
