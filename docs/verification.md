@@ -17,3 +17,7 @@ Three real subscription-backed clients were asked to audit the same small determ
 | Antigravity CLI 1.5.25, default model | Found the same issue and identified the stub and exact assertions; fixture unchanged. |
 
 These are single-task harness-audit smoke tests, not comparative evaluations of model quality or latency. Codex also attempted a broad filename search outside the disposable fixture, so the final skill wording now explicitly scopes search to the requested project. The tightened wording has not been re-tested across all three clients. Native discovery versus explicit invocation is not independently established for every client.
+
+## Prompt-audit smoke test
+
+A second fixture included a JSON application contract and contradictory plain-text prompt. Claude Code Sonnet identified the conflict, proposed retaining the JSON contract, and correctly marked target-model behavior unverified. No fixture changes. Antigravity's separate prompt-audit attempt produced no audit because headless command permission was denied; no permissions were relaxed. Prompt-audit behavior in Codex and Antigravity remains unverified.
