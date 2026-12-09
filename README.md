@@ -20,13 +20,13 @@ One [Agent Skills](https://agentskills.io/) skill, two audit modes. No runtime, 
 With the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```sh
-npx skills add zabillia/unhobbling-agent-harnesses
+npx skills add Bl0ck154/unhobbling-agent-harnesses
 ```
 
 To install in the current project for selected clients:
 
 ```sh
-npx skills add zabillia/unhobbling-agent-harnesses -a claude-code codex antigravity-cli
+npx skills add Bl0ck154/unhobbling-agent-harnesses -a claude-code codex antigravity-cli
 ```
 
 Or copy `skills/unhobbling-agent-harnesses/` into your client's supported skills directory. Clients without native skill discovery can read SKILL.md and its linked audit files directly.
