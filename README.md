@@ -9,7 +9,7 @@ Original sources from the Apache-2.0 Claude Code claude-api skill:
 - [prompt-audit.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/shared/prompt-audit.md)
 - [harness-audit.md](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/shared/harness-audit.md)
 
-This is an independent adaptation, not an official Anthropic project. See [NOTICE](NOTICE) for attribution and [upstream coverage](docs/upstream-coverage.md) for what was adapted.
+This is an independent adaptation, not an official Anthropic project. See [NOTICE](NOTICE) for attribution and the [pinned upstream coverage map](docs/upstream-coverage.md) for the corresponding sections, retained principles, and deliberate differences.
 
 Remove outdated instructions and unnecessary agent orchestration where evidence supports it. Keep the structure that protects correctness, security and reliable execution.
 
@@ -68,7 +68,7 @@ It distinguishes redundant model-quality checks from hard guarantees such as aut
 
 ## Status and provenance
 
-Initial release: December 9, 2026. Portable Markdown instructions; see [verification](docs/verification.md) for what has actually been tested. Client support and model capabilities vary.
+Initial release: December 9, 2026. v0.2.0 restores the original audit structure, four harness classes, keep lists, and verification procedure. Portable Markdown instructions; see [verification](docs/verification.md) for what has actually been tested. Client support and model capabilities vary.
 
 An independent adaptation, not an official Anthropic project. See [NOTICE](NOTICE) for upstream sources and license. Contributions with reproducible before/after evaluations are welcome.
 
